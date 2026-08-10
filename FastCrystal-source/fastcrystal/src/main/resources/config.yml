@@ -1,0 +1,15 @@
+# FastCrystal config
+#
+# cooldown-ticks: how many ticks a player must wait between placing two end crystals.
+#   Vanilla has no built-in cooldown, so 0 = as fast as the player can click.
+#   1 tick = 1/20 second. Set higher if you want to slow it back down a bit.
+cooldown-ticks: 0
+
+# bypass-obstruction: if true, ignores the vanilla check that blocks placing a
+# crystal when an entity (player/mob) is standing where the crystal would spawn.
+# This is what most "crystal PvP" servers mean by fast/instant crystal placement.
+bypass-obstruction: true
+
+# require-permission: if true, only players with 'fastcrystal.bypass' get the
+# fast placement. If false, it applies to everyone.
+require-permission: false

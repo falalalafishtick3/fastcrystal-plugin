@@ -1,0 +1,17 @@
+name: FastCrystal
+version: '1.0.0'
+main: com.fastcrystal.plugin.FastCrystalPlugin
+api-version: '1.21'
+author: You
+description: Reduces the delay between breaking and placing End Crystals for faster crystal PvP.
+commands:
+  fastcrystal:
+    description: Reload the FastCrystal config
+    permission: fastcrystal.admin
+    usage: /fastcrystal reload
+permissions:
+  fastcrystal.admin:
+    default: op
+  fastcrystal.bypass:
+    description: Players with this permission get the reduced crystal cooldown
+    default: true
